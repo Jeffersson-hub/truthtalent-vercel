@@ -1,0 +1,11 @@
+{
+  "name": "extract-cv-data",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "scripts": {
+    "start": "deno run --allow-net --allow-env index.ts"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.0.0"
+  }
+}
